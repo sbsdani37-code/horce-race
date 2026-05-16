@@ -86,5 +86,15 @@ pos[country]+"px";
 
 </script>
 
-</body>
+</body><button onclick="moveHorse('ro',50)">
+RO
+</button>
+
+<button onclick="moveHorse('de',50)">
+DE
+</button>
+
+<button onclick="moveHorse('us',50)">
+US
+</button>
 </html>
