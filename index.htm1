@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Horse Race</title>
+
+<style>
+
+body{
+background:#1b5e20;
+overflow:hidden;
+font-family:Arial;
+margin:0;
+}
+
+.lane{
+position:relative;
+height:90px;
+border-bottom:2px dashed white;
+}
+
+.flag{
+position:absolute;
+left:10px;
+top:25px;
+font-size:35px;
+}
+
+.horse{
+position:absolute;
+left:80px;
+top:15px;
+font-size:50px;
+transition:0.3s;
+}
+
+.finish{
+position:absolute;
+right:50px;
+top:0;
+width:10px;
+height:100%;
+background:repeating-linear-gradient(
+white 0 20px,
+black 20px 40px
+);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="finish"></div>
+
+<div class="lane">
+<div class="flag">🇷🇴</div>
+<div class="horse" id="ro">🐎</div>
+</div>
+
+<div class="lane">
+<div class="flag">🇩🇪</div>
+<div class="horse" id="de">🐎</div>
+</div>
+
+<div class="lane">
+<div class="flag">🇺🇸</div>
+<div class="horse" id="us">🐎</div>
+</div>
+
+<script>
+
+let pos = {
+ro:80,
+de:80,
+us:80
+};
+
+function moveHorse(country, amount){
+
+pos[country]+=amount;
+
+document.getElementById(country).style.left =
+pos[country]+"px";
+
+}
+
+</script>
+
+</body>
+</html>
